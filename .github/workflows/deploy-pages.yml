@@ -19,8 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     env:
       GITHUB_PAGES: "true"
-      NEXT_PUBLIC_BASE_PATH: /my-websites
-      NEXT_PUBLIC_SITE_URL: https://thtsleepyguy.github.io/my-websites
+      NEXT_PUBLIC_BASE_PATH: ""
+      NEXT_PUBLIC_SITE_URL: https://thtsleepyguy.github.io
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

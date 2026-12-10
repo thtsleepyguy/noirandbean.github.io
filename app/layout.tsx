@@ -20,7 +20,10 @@ const instrument = Instrument_Sans({
 const description =
   "NOIR & BEAN is a specialty coffee demo: slow mornings, carefully sourced coffee, sample menu prices, and a room worth staying in. A fictional brand built as a design demonstration.";
 
-const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, "");
+const siteUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  "https://noirandbean.vercel.app"
+).replace(/\/$/, "");
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -39,20 +42,11 @@ export const metadata: Metadata = {
     siteName: site.name,
     title: "NOIR & BEAN | Slow mornings, exceptional coffee",
     description,
-    images: [
-      {
-        url: `${siteUrl}/images/noir/og.jpg`,
-        width: 1200,
-        height: 630,
-        alt: "NOIR & BEAN in cream type over a dark café interior.",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "NOIR & BEAN | Slow mornings, exceptional coffee",
     description,
-    images: [`${siteUrl}/images/noir/og.jpg`],
   },
   robots: {
     index: true,
@@ -73,7 +67,7 @@ const structuredData = {
   description:
     "A fictional specialty coffee shop demo. Sample menu, placeholder address, and demo forms.",
   url: siteUrl,
-  image: `${siteUrl}/images/noir/og.jpg`,
+  image: `${siteUrl}/opengraph-image.png`,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
